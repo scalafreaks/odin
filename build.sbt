@@ -101,7 +101,7 @@ lazy val versions = new {
 
   val slf4j1 = "1.7.36"
 
-  val sourcecode = "0.4.4"
+  val sourcecode = "0.4.6"
 
   val zio = "1.0.18"
 
